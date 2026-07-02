@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>Learning Video</title>
+    <link rel="stylesheet" href="video.css">
+</head>
+<body>
+    <header>
+        <h1>Learning Video</h1>
+    </header>
+    <div class="container">
+        <h2 id="topicTitle">
+            Topic Name
+        </h2>
+        <!-- Video -->
+        <div class="video-box">
+    <button class="watch-btn" onclick="watchVideo()">
+        🎥 Watch Video
+    </button>
+</div>
+        <!-- Notes -->
+         <div class="notes">
+            <h3>Topic Notes</h3>
+            <p id="notes">
+                Study notes will appear here.
+            </p>
+        </div>
+        <!-- Buttons -->
+         <div class="buttons">
+            <button
+            onclick="completeCurrentTopic()">
+            Complete Topic
+        </button>
+        <button
+        onclick="continueLearning()">
+        Next Topic
+    </button>
+</div>
+</div>
+<script src="video.js"></script>
+</body>
+</html>

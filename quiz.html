@@ -1,0 +1,79 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Course Quiz</h1>
+        <div class="quiz-info">
+            <p id="questionNumber">
+                Question 1 / 10
+            </p>
+            <p id="timer">
+                10:00
+            </p>
+        </div>
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+        <h2 id="question">
+            Loading Question...
+        </h2>
+        <div id="options">
+            <label>
+                <input
+                type="radio"
+                name="answer"
+                value="0">
+                <span id="option0"></span>
+            </label>
+            <label>
+                <input
+                type="radio"
+                name="answer"
+                value="1">
+                <span id="option1"></span>
+            </label>
+            <label>
+                <input
+                type="radio"
+                name="answer"
+                value="2">
+                <span id="option2"></span>
+            </label>
+            <label>
+                <input
+                type="radio"
+                name="answer"
+                value="3">
+                <span id="option3"></span>
+            </label>
+        </div>
+        <div class="buttons">
+            <button
+            onclick="previousQuestion()">
+            Previous
+        </button>
+        <button
+        onclick="nextQuestion()">
+        Next
+    </button>
+    <button
+    onclick="submitQuiz()">
+    Submit Quiz
+</button>
+</div>
+<div id="result">
+
+</div>
+</div>
+<script src="quiz.js"></script>
+</body>
+</html>
+```

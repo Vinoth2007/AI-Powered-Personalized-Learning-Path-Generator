@@ -1,0 +1,109 @@
+/* ==========================
+   RESET
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+/* ==========================
+   BODY
+========================== */
+body{
+    background:#f4f6f9;
+}
+/* ==========================
+   HEADER
+========================== */
+header{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+header h1{
+    margin-bottom:10px;
+}
+/* ==========================
+   PROGRESS
+========================== */
+.progress-section{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,.15);
+}
+progress{
+    width:100%;
+    height:25px;
+}
+#progressText{
+    margin-top:10px;
+    text-align:center;
+    font-weight:bold;
+}
+/* ==========================
+   ROADMAP
+========================== */
+#roadmapContainer{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+}
+.topic{
+    background:white;
+    padding:18px;
+    margin-bottom:15px;
+    border-left:6px solid #1565c0;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+.topic:hover{
+    transform:translateX(8px);
+    background:#e3f2fd;
+}
+.topic h3{
+    color:#1565c0;
+}
+/* ==========================
+   BUTTONS
+========================== */
+.buttons{
+    text-align:center;
+    margin:40px;
+}
+.buttons button{
+    padding:14px 30px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    background:#1565c0;
+    color:white;
+}
+.buttons button:hover{
+    background:#0d47a1;
+}
+/* ==========================
+   MOBILE
+========================== */
+@media(max-width:768px){
+.progress-section,
+#roadmapContainer{
+    width:95%;
+}
+.topic{
+    padding:15px;
+}
+.buttons button{
+
+    width:90%;
+
+}
+}

@@ -1,0 +1,103 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f7fc;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    margin:0;
+}
+
+header button{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.courses{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    color:#0d47a1;
+    text-align:center;
+}
+
+.card p{
+    text-align:center;
+    font-weight:bold;
+}
+
+.card ol{
+    margin-left:20px;
+    line-height:1.8;
+}
+
+.card button{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    background:#1976d2;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#1565c0;
+}
+
+.center-buttons{
+    text-align:center;
+    margin:30px;
+}
+
+.center-buttons button{
+    margin:10px;
+    padding:12px 25px;
+    border:none;
+    border-radius:6px;
+    background:green;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.center-buttons button:hover{
+    background:darkgreen;
+}
+
+@media(max-width:768px){
+    .courses{
+        grid-template-columns:1fr;
+    }
+
+    header{
+        flex-direction:column;
+        gap:10px;
+    }
+}

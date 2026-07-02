@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>Skill Assessment</title>
+    <link rel="stylesheet" href="assessment.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Skill Assessment Test</h1>
+        <p>
+            Answer the questions to get your personalized learning path.
+        </p>
+        <form id="assessmentForm">
+            <!-- Question 1 -->
+             <div class="question">
+                <h3>1. Which programming language do you know?</h3>
+                <label>
+                    <input
+                    type="radio"
+                    name="q1"
+                    value="python">
+                    Python
+                </label>
+                <label>
+                    <input
+                    type="radio"
+                    name="q1"
+                    value="java">
+                    Java
+                </label>
+                <label>
+                    <input
+                    type="radio"
+                    name="q1"
+                    value="c">
+                    C
+                </label>
+                <label>
+                    <input
+                    type="radio"
+                    name="q1"
+                    value="cpp">
+                    C++
+                </label>
+            </div>
+            <!-- Question 2 -->
+             <div class="question">
+                <h3>2. Programming Experience</h3>
+                <select id="experience">
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                </select>
+            </div>
+            <!-- Question 3 -->
+             <div class="question">
+                <h3>3. Preferred Learning Style</h3>
+                <label>
+                    <input
+                    type="radio"
+                    name="style"
+                    value="video">
+                    Video
+                </label>
+                <label>
+                    <input
+                    type="radio"
+                    name="style"
+                    value="notes">
+                    Notes
+                </label>
+                <label>
+                    <input
+                    type="radio"
+                    name="style"
+                    value="both">
+                    Both
+                </label>
+            </div>
+            <button type="submit">
+                Get AI Recommendation
+            </button>
+        </form>
+        <div id="result"></div>
+    </div>
+    <script src="assessment.js"></script>
+</body>
+</html>

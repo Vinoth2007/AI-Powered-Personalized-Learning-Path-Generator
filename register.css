@@ -1,0 +1,122 @@
+/* =========================
+   RESET
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+/* =========================
+   BODY
+========================= */
+body{
+    background:#f4f6f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+/* =========================
+   CONTAINER
+========================= */
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+/* =========================
+   REGISTER BOX
+========================= */
+.register-box{
+    width:420px;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+/* =========================
+   TITLE
+========================= */
+.register-box h1{
+    text-align:center;
+    color:#1565c0;
+    margin-bottom:10px;
+}
+.register-box p{
+    text-align:center;
+    margin-bottom:20px;
+}
+/* =========================
+   INPUT GROUP
+========================= */
+.input-group{
+    margin-bottom:18px;
+}
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+.input-group input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:16px;
+}
+.input-group input:focus{
+    border:1px solid #1565c0;
+    outline:none;
+}
+
+/* =========================
+   CHECKBOX
+========================= */
+
+.checkbox{
+
+    margin-bottom:20px;
+
+}
+/* =========================
+   BUTTON
+========================= */
+button{
+    width:100%;
+    padding:14px;
+    background:#1565c0;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+button:hover{
+    background:#0d47a1;
+}
+/* =========================
+   LOGIN LINK
+========================= */
+.login-link{
+    margin-top:20px;
+    text-align:center;
+}
+.login-link a{
+    color:#1565c0;
+    text-decoration:none;
+    font-weight:bold;
+}
+.login-link a:hover{
+    text-decoration:underline;
+}
+/* =========================
+   MOBILE
+========================= */
+@media(max-width:768px){
+.register-box{
+    width:90%;
+}
+}

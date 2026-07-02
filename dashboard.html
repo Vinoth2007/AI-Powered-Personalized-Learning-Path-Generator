@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Learning Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Learning Dashboard</h1>
+
+<h2 id="welcome">Welcome Student 👋</h2>
+
+<button onclick="logout()">Logout</button>
+
+</header>
+
+<h2 align="center">Select Your Learning Path</h2>
+
+<div class="courses">
+
+<!-- Python -->
+
+<div class="card">
+
+<h2>🐍 Python</h2>
+
+<p><b>10 Topics</b></p>
+<button onclick="openCourse('python')">
+
+Start Learning
+
+</button>
+
+</div>
+
+<!-- Java -->
+
+<div class="card">
+
+<h2>☕ Java</h2>
+
+<p><b>10 Topics</b></p>
+<button onclick="openCourse('java')">
+
+Start Learning
+
+</button>
+
+</div>
+
+<!-- C -->
+
+<div class="card">
+
+<h2>💻 C Programming</h2>
+
+<p><b>10 Topics</b></p>
+<button onclick="openCourse('c')">
+
+Start Learning
+
+</button>
+
+</div>
+
+<!-- C++ -->
+
+<div class="card">
+
+<h2>⚙️ C++</h2>
+
+<p><b>10 Topics</b></p>
+<button onclick="openCourse('cpp')">
+
+Start Learning
+
+</button>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="center-buttons">
+
+<button onclick="window.location.href='roadmap.html'">
+
+View Progress
+
+</button>
+
+<button onclick="window.location.href='certificate.html'">
+
+Certificate
+
+</button>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* ==========================
+   RESET
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+/* ==========================
+   BODY
+========================== */
+body{
+    background:#f4f6f9;
+
+}
+/* ==========================
+   HEADER
+========================== */
+header{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+/* ==========================
+   CONTAINER
+========================== */
+.container{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+.container h2{
+    text-align:center;
+    color:#1565c0;
+    margin-bottom:20px;
+}
+/* ==========================
+   VIDEO
+========================== */
+video{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:25px;
+}
+/* ==========================
+   NOTES
+========================== */
+.notes{
+    background:#f9f9f9;
+    padding:20px;
+    border-left:5px solid #1565c0;
+    border-radius:8px;
+}
+.notes h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+/* ==========================
+   BUTTONS
+========================== */
+
+.buttons{
+    margin-top:25px;
+    text-align:center;
+}
+.buttons button{
+    padding:14px 30px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    background:#1565c0;
+    color:white;
+    cursor:pointer;
+    font-size:17px;
+}
+.buttons button:hover{
+    background:#0d47a1;
+}
+/* ==========================
+   MOBILE
+========================== */
+@media(max-width:768px){
+.container{
+    width:95%;
+    padding:20px;
+}
+.buttons button{
+    width:100%;
+}
+}

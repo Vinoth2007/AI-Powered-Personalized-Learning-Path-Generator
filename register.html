@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+<div class="container">
+    <div class="register-box">
+        <h1>Create Account</h1>
+        <p>AI-Powered Personalized Learning Path Generator</p>
+        <form id="registerForm">
+            <!-- Full Name -->
+            <div class="input-group">
+                <label>Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Full Name"
+                    required>
+            </div>
+            <!-- Email -->
+            <div class="input-group">
+                <label>Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter Email"
+                    required>
+            </div>
+            <!-- Mobile -->
+            <div class="input-group">
+                <label>Mobile Number</label>
+                <input
+                    type="tel"
+                    id="mobile"
+                    placeholder="Enter Mobile Number"
+                    required>
+            </div>
+            <!-- Password -->
+            <div class="input-group">
+                <label>Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create Password"
+                    required>
+            </div>
+            <!-- Confirm Password -->
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password"
+                    required>
+            </div>
+            <!-- Show Password -->
+            <div class="checkbox">
+                <input
+                    type="checkbox"
+                    id="showPassword">
+                <label for="showPassword">
+                    Show Password
+                </label>
+            </div>
+            <!-- Register Button -->
+            <button type="submit">
+                Register
+            </button>
+        </form>
+        <p class="login-link">
+            Already have an account?
+            <a href="login.html">
+                Login
+            </a>
+        </p>
+    </div>
+</div>
+<script src="register.js"></script>
+</body>
+</html>

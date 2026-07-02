@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>Learning Roadmap</title>
+    <link rel="stylesheet" href="roadmap.css">
+</head>
+<body>
+    <header>
+        <h1>Learning Roadmap</h1>
+        <p id="courseName"></p>
+    </header>
+    <section class="progress-section">
+        <h3>Course Progress</h3>
+        <progress
+        id="progressBar"
+        value="0"
+        max="100">
+    </progress>
+    <p id="progressText">
+        0% Completed
+    </p>
+</section>
+<section id="roadmapContainer">
+    <!-- Topics Loaded Here -->
+    </section>
+    <section class="buttons">
+        <button onclick="startCourse()">
+            Start Learning
+        </button>
+        <button onclick="goDashboard()">
+            Dashboard
+        </button>
+    </section>
+    <script src="roadmap.js"></script>
+</body>
+</html>
